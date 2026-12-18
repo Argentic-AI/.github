@@ -1,11 +1,13 @@
 # Argentic
 
-Argentic is an engine that keeps AI agents right for hours while prompt size is bounded.
+Argentic is an engine that keeps AI agents accurate for hours and days. What they were told early stays in reach.
 
-Your agent stays right for hours. Bring the agent you built; Argentic runs it on a budget you set and shows you every step it took.
+Bring the agent you built and Argentic runs it. On OpenHaulBench, two held-out seeds scored 0.86 to 0.90, and a 14-day run scored 0.83. The benchmark and run files are public, so you can check them.
 
 Website: https://getargentic.com
 
 Docs: https://getargentic.com/docs
+
+Research: https://getargentic.com/research
 
 Plugins for Claude Code and Codex: https://github.com/Argentic-AI/argentic-plugins
